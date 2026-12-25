@@ -16,19 +16,23 @@
 
 - Доска проекта: [Project](https://github.com/users/ty4a4o/projects/1)
 - Устав проекта: [docs/charter.md](docs/charter.md)
-- Командный договор: [docs/tasks/team-agreement.md](docs/tasks/team-agreement.md)
+- Командный договор: [docs/team-agreement.md](docs/team-agreement.md)
+- Риски и качество: [docs/](docs/)
 - Задание ЛР 1: [docs/tasks/lab-1-assignment.md](docs/tasks/lab-1-assignment.md)
+- Задание ЛР 2: [docs/tasks/lab-2-assignment.md](docs/tasks/lab-2-assignment.md)
+- Задание ЛР 3: [docs/tasks/lab-3-assignment.md](docs/tasks/lab-3-assignment.md)
+- Задание ЛР 4: [docs/tasks/lab-4-assignment.md](docs/tasks/lab-4-assignment.md)
 
 ## Статус
 
-| ЛР | Тема | Статус |
+| ЛР | Тема | Главные результаты | Релиз | Задание | Статус |
 |---|---|---|
-| 1 | Инициация проекта | в работе |
-| 2 | Требования, содержание, данные | |
-| 3 | Планирование | |
-| 4 | Риски и качество | |
-| 5 | Исполнение и мониторинг | |
-| 6 | Завершение и защита | |
+| 1 | Инициация проекта | | | | |
+| 2 | Требования, содержание, данные | | | | |
+| 3 | Планирование | | | | |
+| 4 | Риски и качество | | | | |
+| 5 | Исполнение и мониторинг | | | | |
+| 6 | Завершение и защита | | | | |
 
 
 ## Правила работы
